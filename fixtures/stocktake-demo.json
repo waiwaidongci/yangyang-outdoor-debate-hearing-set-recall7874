@@ -1,0 +1,667 @@
+[
+  {
+    "action": "record-missing-machines",
+    "data": {
+      "records": [
+        {
+          "zone": "north",
+          "serial": "N1000",
+          "complete": true,
+          "recorded_at": 1796760000
+        },
+        {
+          "zone": "north",
+          "serial": "N1001",
+          "complete": true,
+          "recorded_at": 1796760000
+        },
+        {
+          "zone": "north",
+          "serial": "N1002",
+          "complete": true,
+          "recorded_at": 1796760000
+        },
+        {
+          "zone": "north",
+          "serial": "N1003",
+          "complete": true,
+          "recorded_at": 1796760000
+        },
+        {
+          "zone": "north",
+          "serial": "N1004",
+          "complete": true,
+          "recorded_at": 1796760000
+        },
+        {
+          "zone": "north",
+          "serial": "N1005",
+          "complete": true,
+          "recorded_at": 1796760000
+        },
+        {
+          "zone": "north",
+          "serial": "N1006",
+          "complete": true,
+          "recorded_at": 1796760000
+        },
+        {
+          "zone": "north",
+          "serial": "N1007",
+          "complete": true,
+          "recorded_at": 1796760000
+        },
+        {
+          "zone": "north",
+          "serial": "N1008",
+          "complete": true,
+          "recorded_at": 1796760000
+        },
+        {
+          "zone": "north",
+          "serial": "N1009",
+          "complete": true,
+          "recorded_at": 1796760000
+        },
+        {
+          "zone": "north",
+          "serial": "A1?",
+          "complete": false,
+          "recorded_at": 1796760000
+        },
+        {
+          "zone": "north",
+          "serial": "A2?",
+          "complete": false,
+          "recorded_at": 1796760000
+        },
+        {
+          "zone": "north",
+          "serial": "A3?",
+          "complete": false,
+          "recorded_at": 1796760000
+        },
+        {
+          "zone": "north",
+          "serial": "A4?",
+          "complete": false,
+          "recorded_at": 1796760000
+        },
+        {
+          "zone": "north",
+          "serial": "A5?",
+          "complete": false,
+          "recorded_at": 1796760000
+        },
+        {
+          "zone": "north",
+          "serial": "N6?",
+          "complete": false,
+          "recorded_at": 1796760000
+        },
+        {
+          "zone": "north",
+          "serial": "N7?",
+          "complete": false,
+          "recorded_at": 1796760000
+        },
+        {
+          "zone": "north",
+          "serial": "N8?",
+          "complete": false,
+          "recorded_at": 1796760000
+        },
+        {
+          "zone": "north",
+          "serial": "N9?",
+          "complete": false,
+          "recorded_at": 1796760000
+        },
+        {
+          "zone": "north",
+          "serial": "N10?",
+          "complete": false,
+          "recorded_at": 1796760000
+        },
+        {
+          "zone": "south",
+          "serial": "S1000",
+          "complete": true,
+          "recorded_at": 1796760000
+        },
+        {
+          "zone": "south",
+          "serial": "S1001",
+          "complete": true,
+          "recorded_at": 1796760000
+        },
+        {
+          "zone": "south",
+          "serial": "S1002",
+          "complete": true,
+          "recorded_at": 1796760000
+        },
+        {
+          "zone": "south",
+          "serial": "S1003",
+          "complete": true,
+          "recorded_at": 1796760000
+        },
+        {
+          "zone": "south",
+          "serial": "S1004",
+          "complete": true,
+          "recorded_at": 1796760000
+        },
+        {
+          "zone": "south",
+          "serial": "S1005",
+          "complete": true,
+          "recorded_at": 1796760000
+        },
+        {
+          "zone": "south",
+          "serial": "S1006",
+          "complete": true,
+          "recorded_at": 1796760000
+        },
+        {
+          "zone": "south",
+          "serial": "S1007",
+          "complete": true,
+          "recorded_at": 1796760000
+        },
+        {
+          "zone": "south",
+          "serial": "S1008",
+          "complete": true,
+          "recorded_at": 1796760000
+        },
+        {
+          "zone": "south",
+          "serial": "S1009",
+          "complete": true,
+          "recorded_at": 1796760000
+        },
+        {
+          "zone": "south",
+          "serial": "A1?",
+          "complete": false,
+          "recorded_at": 1796760000
+        },
+        {
+          "zone": "south",
+          "serial": "A2?",
+          "complete": false,
+          "recorded_at": 1796760000
+        },
+        {
+          "zone": "south",
+          "serial": "A3?",
+          "complete": false,
+          "recorded_at": 1796760000
+        },
+        {
+          "zone": "south",
+          "serial": "A4?",
+          "complete": false,
+          "recorded_at": 1796760000
+        },
+        {
+          "zone": "south",
+          "serial": "A5?",
+          "complete": false,
+          "recorded_at": 1796760000
+        },
+        {
+          "zone": "south",
+          "serial": "S6?",
+          "complete": false,
+          "recorded_at": 1796760000
+        },
+        {
+          "zone": "south",
+          "serial": "S7?",
+          "complete": false,
+          "recorded_at": 1796760000
+        },
+        {
+          "zone": "south",
+          "serial": "S8?",
+          "complete": false,
+          "recorded_at": 1796760000
+        },
+        {
+          "zone": "south",
+          "serial": "S9?",
+          "complete": false,
+          "recorded_at": 1796760000
+        },
+        {
+          "zone": "south",
+          "serial": "S10?",
+          "complete": false,
+          "recorded_at": 1796760000
+        }
+      ]
+    },
+    "expect": {
+      "recorded": 40,
+      "min_missing": 35,
+      "max_missing": 40,
+      "actual_missing": null,
+      "hold_adjusted": false
+    }
+  },
+  {
+    "action": "query-missing-machines",
+    "data": {
+      "limit": 7
+    },
+    "expect": {
+      "min_missing": 35,
+      "max_missing": 40,
+      "total_records": 40,
+      "filtered_records": 40
+    }
+  },
+  {
+    "action": "query-missing-machines",
+    "data": {
+      "zone": "north",
+      "limit": 100
+    },
+    "expect": {
+      "min_missing": 35,
+      "max_missing": 40,
+      "filtered_records": 20,
+      "total_records": 40
+    }
+  },
+  {
+    "action": "query-missing-machines",
+    "data": {
+      "limit": 7,
+      "offset": 35
+    },
+    "expect": {
+      "min_missing": 35,
+      "max_missing": 40
+    }
+  },
+  {
+    "action": "register-spare-machines",
+    "data": {
+      "registered_at": 1796760010,
+      "serials": [
+        "SP-01",
+        "SP-02",
+        "SP-03",
+        "SP-04",
+        "SP-05",
+        "SP-06",
+        "SP-07",
+        "SP-08",
+        "SP-09",
+        "SP-10",
+        "SP-11",
+        "SP-12",
+        "SP-13",
+        "SP-14",
+        "SP-15",
+        "SP-16",
+        "SP-17",
+        "SP-18",
+        "SP-19",
+        "SP-20",
+        "SP-21",
+        "SP-22",
+        "SP-23",
+        "SP-24",
+        "SP-25",
+        "SP-26",
+        "SP-27",
+        "SP-28",
+        "SP-29",
+        "SP-30",
+        "SP-31",
+        "SP-32",
+        "SP-33",
+        "SP-34",
+        "SP-35",
+        "SP-36",
+        "SP-37",
+        "SP-38",
+        "SP-39",
+        "SP-40",
+        "SP-41",
+        "SP-42",
+        "SP-43",
+        "SP-44",
+        "SP-45"
+      ]
+    },
+    "expect": {
+      "registered": 45
+    }
+  },
+  {
+    "action": "reserve-spare-machines",
+    "data": {
+      "count": 40
+    },
+    "expect": {
+      "requested": 40,
+      "held": 40,
+      "guarantees_coverage": true
+    }
+  },
+  {
+    "action": "query-spare-coverage",
+    "data": {},
+    "expect": {
+      "needed": 40,
+      "shortfall": 0,
+      "covered": true,
+      "borrowable": 5
+    }
+  },
+  {
+    "action": "reserve-spare-machines",
+    "data": {
+      "count": 36
+    },
+    "expect": {
+      "held": 36
+    }
+  },
+  {
+    "action": "checkout-spare-machines",
+    "data": {
+      "receipt": "loan-east-1",
+      "borrower": "east-yard",
+      "lent_at": 1796760020,
+      "count": 4
+    },
+    "expect": {
+      "count": 4,
+      "status": "lent",
+      "valid": true
+    }
+  },
+  {
+    "action": "record-missing-machines",
+    "data": {
+      "records": [
+        {
+          "zone": "north",
+          "serial": "A9001",
+          "complete": true,
+          "supersedes": "A1?",
+          "recorded_at": 1796760030
+        },
+        {
+          "zone": "north",
+          "serial": "A9002",
+          "complete": true,
+          "supersedes": "A2?",
+          "recorded_at": 1796760030
+        },
+        {
+          "zone": "north",
+          "serial": "A9003",
+          "complete": true,
+          "supersedes": "A3?",
+          "recorded_at": 1796760030
+        },
+        {
+          "zone": "north",
+          "serial": "A9005",
+          "complete": true,
+          "supersedes": "A4?",
+          "recorded_at": 1796760030
+        },
+        {
+          "zone": "north",
+          "serial": "A9007",
+          "complete": true,
+          "supersedes": "A5?",
+          "recorded_at": 1796760030
+        },
+        {
+          "zone": "north",
+          "serial": "N9006",
+          "complete": true,
+          "supersedes": "N6?",
+          "recorded_at": 1796760030
+        },
+        {
+          "zone": "north",
+          "serial": "N9007",
+          "complete": true,
+          "supersedes": "N7?",
+          "recorded_at": 1796760030
+        },
+        {
+          "zone": "north",
+          "serial": "N9008",
+          "complete": true,
+          "supersedes": "N8?",
+          "recorded_at": 1796760030
+        },
+        {
+          "zone": "north",
+          "serial": "N9009",
+          "complete": true,
+          "supersedes": "N9?",
+          "recorded_at": 1796760030
+        },
+        {
+          "zone": "north",
+          "serial": "N9010",
+          "complete": true,
+          "supersedes": "N10?",
+          "recorded_at": 1796760030
+        },
+        {
+          "zone": "south",
+          "serial": "A9001",
+          "complete": true,
+          "supersedes": "A1?",
+          "recorded_at": 1796760030
+        },
+        {
+          "zone": "south",
+          "serial": "A9002",
+          "complete": true,
+          "supersedes": "A2?",
+          "recorded_at": 1796760030
+        },
+        {
+          "zone": "south",
+          "serial": "A9004",
+          "complete": true,
+          "supersedes": "A3?",
+          "recorded_at": 1796760030
+        },
+        {
+          "zone": "south",
+          "serial": "A9006",
+          "complete": true,
+          "supersedes": "A4?",
+          "recorded_at": 1796760030
+        },
+        {
+          "zone": "south",
+          "serial": "A9008",
+          "complete": true,
+          "supersedes": "A5?",
+          "recorded_at": 1796760030
+        },
+        {
+          "zone": "south",
+          "serial": "S9006",
+          "complete": true,
+          "supersedes": "S6?",
+          "recorded_at": 1796760030
+        },
+        {
+          "zone": "south",
+          "serial": "S9007",
+          "complete": true,
+          "supersedes": "S7?",
+          "recorded_at": 1796760030
+        },
+        {
+          "zone": "south",
+          "serial": "S9008",
+          "complete": true,
+          "supersedes": "S8?",
+          "recorded_at": 1796760030
+        },
+        {
+          "zone": "south",
+          "serial": "S9009",
+          "complete": true,
+          "supersedes": "S9?",
+          "recorded_at": 1796760030
+        },
+        {
+          "zone": "south",
+          "serial": "S9010",
+          "complete": true,
+          "supersedes": "S10?",
+          "recorded_at": 1796760030
+        }
+      ]
+    },
+    "expect": {
+      "superseded": 20,
+      "min_missing": 38,
+      "max_missing": 38,
+      "actual_missing": 38,
+      "hold_adjusted": true
+    }
+  },
+  {
+    "action": "query-spare-coverage",
+    "data": {},
+    "expect": {
+      "actual_missing": 38,
+      "needed": 38,
+      "shortfall": 0,
+      "covered": true,
+      "borrowable": 3
+    }
+  },
+  {
+    "action": "inspect-spare-loan",
+    "data": {
+      "receipt": "loan-east-1"
+    },
+    "expect": {
+      "status": "lent",
+      "valid": true,
+      "count": 4
+    }
+  },
+  {
+    "action": "checkout-spare-machines",
+    "data": {
+      "receipt": "loan-east-2",
+      "borrower": "east-yard",
+      "lent_at": 1796760040,
+      "count": 3
+    },
+    "expect": {
+      "count": 3,
+      "status": "lent"
+    }
+  },
+  {
+    "action": "record-missing-machines",
+    "data": {
+      "records": [
+        {
+          "zone": "north",
+          "serial": "N1013",
+          "complete": true,
+          "recorded_at": 1796760050
+        },
+        {
+          "zone": "north",
+          "serial": "N1014",
+          "complete": true,
+          "recorded_at": 1796760050
+        },
+        {
+          "zone": "north",
+          "serial": "N1015",
+          "complete": true,
+          "recorded_at": 1796760050
+        },
+        {
+          "zone": "north",
+          "serial": "N1016",
+          "complete": true,
+          "recorded_at": 1796760050
+        },
+        {
+          "zone": "north",
+          "serial": "N1017",
+          "complete": true,
+          "recorded_at": 1796760050
+        }
+      ]
+    },
+    "expect": {
+      "recorded": 5,
+      "actual_missing": 43,
+      "hold_adjusted": false
+    }
+  },
+  {
+    "action": "query-spare-coverage",
+    "data": {},
+    "expect": {
+      "needed": 43,
+      "shortfall": 5,
+      "covered": false
+    }
+  },
+  {
+    "action": "register-spare-machines",
+    "data": {
+      "registered_at": 1796760060,
+      "serials": [
+        "SP-46",
+        "SP-47",
+        "SP-48",
+        "SP-49",
+        "SP-50"
+      ]
+    },
+    "expect": {
+      "registered": 5
+    }
+  },
+  {
+    "action": "reserve-spare-machines",
+    "data": {
+      "count": 43
+    },
+    "expect": {
+      "held": 43,
+      "guarantees_coverage": true
+    }
+  },
+  {
+    "action": "query-spare-coverage",
+    "data": {},
+    "expect": {
+      "shortfall": 0,
+      "covered": true,
+      "borrowable": 0
+    }
+  }
+]

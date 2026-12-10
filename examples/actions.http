@@ -117,3 +117,76 @@ Content-Type: application/json
   "sets": 2,
   "minimum_charge": 72
 }
+
+###
+
+# 5. 两区各录缺机单，残缺机号可跨区重合。Expected HTTP 200
+POST {{base}}/v1/actions/record-missing-machines
+Content-Type: application/json
+
+{
+  "records": [
+    {"zone": "north", "serial": "N1000", "complete": true, "recorded_at": 1796760000},
+    {"zone": "north", "serial": "A1?", "complete": false, "recorded_at": 1796760000},
+    {"zone": "south", "serial": "S1000", "complete": true, "recorded_at": 1796760000},
+    {"zone": "south", "serial": "A1?", "complete": false, "recorded_at": 1796760000}
+  ]
+}
+
+###
+
+# 6. 回读全场至少和至多缺几台，换页两数照旧。Expected HTTP 200
+POST {{base}}/v1/actions/query-missing-machines
+Content-Type: application/json
+
+{"limit": 25, "offset": 0}
+
+###
+
+# 7. 登记备用机并按上限留机。Expected HTTP 200
+POST {{base}}/v1/actions/register-spare-machines
+Content-Type: application/json
+
+{"registered_at": 1796760010, "serials": ["SP-01", "SP-02", "SP-03", "SP-04"]}
+
+###
+
+POST {{base}}/v1/actions/reserve-spare-machines
+Content-Type: application/json
+
+{"count": 4}
+
+###
+
+# 8. 晚到的完整机号补录，认清实缺后留机按实缺调整。Expected HTTP 200
+POST {{base}}/v1/actions/record-missing-machines
+Content-Type: application/json
+
+{
+  "records": [
+    {"zone": "north", "serial": "A1001", "complete": true, "supersedes": "A1?", "recorded_at": 1796760030},
+    {"zone": "south", "serial": "A1001", "complete": true, "supersedes": "A1?", "recorded_at": 1796760030}
+  ]
+}
+
+###
+
+# 9. 余机签出借给邻场，查留机差几台。Expected HTTP 200
+POST {{base}}/v1/actions/checkout-spare-machines
+Content-Type: application/json
+
+{"receipt": "loan-east-1", "borrower": "east-yard", "lent_at": 1796760040, "count": 1}
+
+###
+
+POST {{base}}/v1/actions/query-spare-coverage
+Content-Type: application/json
+
+{}
+
+###
+
+POST {{base}}/v1/actions/inspect-spare-loan
+Content-Type: application/json
+
+{"receipt": "loan-east-1"}

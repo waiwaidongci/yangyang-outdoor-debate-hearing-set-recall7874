@@ -1,5 +1,5 @@
 """Connect measured operation evidence to incident reports and live decisions."""
-from . import diagnostics, dispatches, inventory, observations
+from . import diagnostics, dispatches, inventory, observations, stocktake
 from . import hearing_pairs as rules
 
 
@@ -8,6 +8,7 @@ def configure(db):
     observations.configure(db)
     diagnostics.configure(db)
     dispatches.configure(db)
+    stocktake.configure(db)
 
 
 def stage(db, data):
@@ -42,6 +43,7 @@ ACTIONS = {
     "inspect-release": dispatches.receipt_detail,
     "list-releases": dispatches.release_history,
     **getattr(rules, "ACTIONS", {}),
+    **stocktake.ACTIONS,
 }
 
-REPLAY_ACTIONS = set()
+REPLAY_ACTIONS = set(stocktake.REPLAY_ACTIONS)
